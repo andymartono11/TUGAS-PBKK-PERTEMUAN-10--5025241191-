@@ -71,6 +71,3 @@ Untuk MySQL atau MariaDB, aktifkan ekstensi `mysqli`, nyalakan server database, 
 ## Referensi
 
 - Studi Kasus ShopEase – Online Store, *Product Requirement Document* ShopEase v1.0, dan *Hands-On Lab* ShopEase.
-- Salwa Nadia Maharani, referensi tugas [MVC](https://salwanm.blogspot.com/2026/11/mvc.html).
-- Proyek dasar [ShopEase di repositori PBKK-C](https://github.com/awokowkw/PBKK-C/tree/main/shopease).
-- [Dokumentasi CodeIgniter 4](https://codeigniter4.github.io/userguide/).
